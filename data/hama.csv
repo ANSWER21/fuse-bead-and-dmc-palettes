@@ -1,0 +1,26 @@
+code,name,hex,r,g,b
+H01,White,#000000,0,0,0
+H02,Cream,#000000,0,0,0
+H03,Yellow,#000000,0,0,0
+H04,Orange,#000000,0,0,0
+H05,Red,#000000,0,0,0
+H06,Pink,#000000,0,0,0
+H07,Purple,#000000,0,0,0
+H08,Blue,#000000,0,0,0
+H09,Light Blue,#000000,0,0,0
+H10,Green,#000000,0,0,0
+H11,Light Green,#000000,0,0,0
+H12,Brown,#000000,0,0,0
+H17,Grey,#000000,0,0,0
+H18,Black,#000000,0,0,0
+H19,Clear,#000000,0,0,0
+H20,Reddish Brown,#000000,0,0,0
+H21,Light Brown,#000000,0,0,0
+H26,Flesh,#000000,0,0,0
+H27,Beige,#000000,0,0,0
+H48,Pastel Pink,#000000,0,0,0
+H55,Glow Green,#000000,0,0,0
+H60,Teddy Bear Brown,#000000,0,0,0
+H61,Gold Metallic,#000000,0,0,0
+H63,Pearl,#000000,0,0,0
+H72,Translucent Blue,#000000,0,0,0

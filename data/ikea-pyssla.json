@@ -1,0 +1,146 @@
+[
+  {
+    "code": "IK01",
+    "name": "White",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK02",
+    "name": "Black",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK03",
+    "name": "Grey",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK04",
+    "name": "Brown",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK05",
+    "name": "Beige",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK06",
+    "name": "Red",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK07",
+    "name": "Orange",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK08",
+    "name": "Yellow",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK09",
+    "name": "Pastel Yellow",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK10",
+    "name": "Light Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK11",
+    "name": "Dark Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK12",
+    "name": "Turquoise",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK13",
+    "name": "Light Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK14",
+    "name": "Dark Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK15",
+    "name": "Purple",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK16",
+    "name": "Light Pink",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK17",
+    "name": "Hot Pink",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "IK18",
+    "name": "Clear",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  }
+]

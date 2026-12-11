@@ -1,0 +1,250 @@
+[
+  {
+    "code": "A3",
+    "name": "Lemon Yellow",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "A6",
+    "name": "Cheddar Gold",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "A8",
+    "name": "Tangerine",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "B3",
+    "name": "Mint Leaf",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "B5",
+    "name": "Kiwi Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "B8",
+    "name": "Pine Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "C2",
+    "name": "Baby Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "C5",
+    "name": "Cobalt Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "C8",
+    "name": "Navy Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "D2",
+    "name": "Lilac",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "D6",
+    "name": "Grape Purple",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "E2",
+    "name": "Sakura Pink",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "E4",
+    "name": "Rose Pink",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "E6",
+    "name": "Berry Pink",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "F3",
+    "name": "Coral Red",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "F5",
+    "name": "Crimson Red",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "G2",
+    "name": "Soft Peach",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "G4",
+    "name": "Warm Tan",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "G6",
+    "name": "Caramel",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "G7",
+    "name": "Terracotta Rust",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "G9",
+    "name": "Cocoa Brown",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "H1",
+    "name": "Pure White",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "H2",
+    "name": "Warm Cream",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "H4",
+    "name": "Light Gray",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "H6",
+    "name": "Dark Gray",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "H7",
+    "name": "Jet Black",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "M1",
+    "name": "Metallic Gold",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P1",
+    "name": "Pearl Ivory",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "T1",
+    "name": "Clear Transparent",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "T2",
+    "name": "Jelly Sky Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "Y1",
+    "name": "Luminous Glow Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  }
+]

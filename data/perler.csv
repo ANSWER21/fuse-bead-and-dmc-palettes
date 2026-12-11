@@ -1,0 +1,43 @@
+code,name,hex,r,g,b
+P01,White,#000000,0,0,0
+P02,Cream,#000000,0,0,0
+P03,Yellow,#000000,0,0,0
+P04,Orange,#000000,0,0,0
+P05,Red,#000000,0,0,0
+P06,Bubblegum,#000000,0,0,0
+P07,Purple,#000000,0,0,0
+P08,Dark Blue,#000000,0,0,0
+P09,Light Blue,#000000,0,0,0
+P10,Dark Green,#000000,0,0,0
+P11,Light Green,#000000,0,0,0
+P12,Brown,#000000,0,0,0
+P17,Cheddar,#000000,0,0,0
+P18,Black,#000000,0,0,0
+P19,Clear,#000000,0,0,0
+P20,Rust,#000000,0,0,0
+P21,Light Brown,#000000,0,0,0
+P33,Peach,#000000,0,0,0
+P35,Tan,#000000,0,0,0
+P38,Magenta,#000000,0,0,0
+P52,Pastel Blue,#000000,0,0,0
+P53,Pastel Green,#000000,0,0,0
+P54,Pastel Lavender,#000000,0,0,0
+P56,Pastel Yellow,#000000,0,0,0
+P58,Toothpaste,#000000,0,0,0
+P59,Hot Coral,#000000,0,0,0
+P60,Plum,#000000,0,0,0
+P61,Kiwi Lime,#000000,0,0,0
+P62,Turquoise,#000000,0,0,0
+P63,Blush,#000000,0,0,0
+P65,Pearl White,#000000,0,0,0
+P70,Periwinkle,#000000,0,0,0
+P72,Clear Blue,#000000,0,0,0
+P75,Glow-in-the-Dark Green,#000000,0,0,0
+P79,Light Pink,#000000,0,0,0
+P80,Parrot Green,#000000,0,0,0
+P83,Pink,#000000,0,0,0
+P85,Gold Metallic,#000000,0,0,0
+P88,Raspberry,#000000,0,0,0
+P90,Butterscotch,#000000,0,0,0
+P92,Dark Grey,#000000,0,0,0
+P93,Light Grey,#000000,0,0,0

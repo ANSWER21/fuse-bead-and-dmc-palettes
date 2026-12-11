@@ -1,0 +1,490 @@
+code,name,hex,r,g,b
+01,White Tin,#000000,0,0,0
+02,Tin,#000000,0,0,0
+03,Tin Medium,#000000,0,0,0
+04,Tin Dark,#000000,0,0,0
+05,Driftwood Light,#000000,0,0,0
+06,Driftwood Medium Light,#000000,0,0,0
+07,Driftwood,#000000,0,0,0
+08,Driftwood Dark,#000000,0,0,0
+09,Cocoa Very Dark,#000000,0,0,0
+10,Tender Green Very Light,#000000,0,0,0
+11,Tender Green Light,#000000,0,0,0
+12,Tender Green,#000000,0,0,0
+13,Nile Green Medium Light,#000000,0,0,0
+14,Apple Green Pale,#000000,0,0,0
+15,Apple Green,#000000,0,0,0
+150,Dusty Rose Ultra Very Dark,#000000,0,0,0
+151,Dusty Rose Very Light,#000000,0,0,0
+152,Shell Pink Medium Light,#000000,0,0,0
+153,Violet Very Light,#000000,0,0,0
+154,Grape Very Dark,#000000,0,0,0
+155,Blue Violet Medium Dark,#000000,0,0,0
+156,Blue Violet Medium Light,#000000,0,0,0
+157,Cornflower Blue Very Light,#000000,0,0,0
+158,Cornflower Blue  Very Dark,#000000,0,0,0
+159,Blue Gray Light,#000000,0,0,0
+16,Chartreuse Light,#000000,0,0,0
+160,Blue Gray Medium,#000000,0,0,0
+161,Blue Gray,#000000,0,0,0
+162,Blue Ultra Very Light,#000000,0,0,0
+163,Celadon Green Medium,#000000,0,0,0
+164,Forest Green Light,#000000,0,0,0
+165,Moss Green Very Light,#000000,0,0,0
+166,Moss Green Medium Light,#000000,0,0,0
+167,Yellow Beige Very Dark,#000000,0,0,0
+168,Pewter Very Light,#000000,0,0,0
+169,Pewter Light,#000000,0,0,0
+17,Yellow Plum Light,#000000,0,0,0
+18,Yellow Plum,#000000,0,0,0
+19,Autumn Gold medium Light,#000000,0,0,0
+20,Shrimp,#000000,0,0,0
+208,Lavender Very Dark,#000000,0,0,0
+209,Lavender Dark,#000000,0,0,0
+21,Alizarin Light,#000000,0,0,0
+210,Lavender Medium,#000000,0,0,0
+211,Lavender Light,#000000,0,0,0
+22,Alizarin,#000000,0,0,0
+221,Shell Pink Very Dark,#000000,0,0,0
+223,Shell Pink Light,#000000,0,0,0
+224,Shell Pink Very Light,#000000,0,0,0
+225,Shell Pink Ultra Very Light,#000000,0,0,0
+23,Apple Blossom,#000000,0,0,0
+24,White Lavender,#000000,0,0,0
+25,Lavender Ultra Light,#000000,0,0,0
+26,Lavender Pale,#000000,0,0,0
+27,White Violet,#000000,0,0,0
+28,Eggplant Medium Light,#000000,0,0,0
+29,Eggplant,#000000,0,0,0
+30,Blueberry Medium Light,#000000,0,0,0
+300,Mahogany Very Dark,#000000,0,0,0
+301,Mahogany Medium,#000000,0,0,0
+3011,Khaki Green Dark,#000000,0,0,0
+3012,Khaki Green Medium,#000000,0,0,0
+3013,Khaki Green Light,#000000,0,0,0
+3021,Brown Gray Very Dark,#000000,0,0,0
+3022,Brown Gray Medium,#000000,0,0,0
+3023,Brown Gray Light,#000000,0,0,0
+3024,Brown Gray Very Light,#000000,0,0,0
+3031,Mocha Brown Very Dark,#000000,0,0,0
+3032,Mocha Brown Medium,#000000,0,0,0
+3033,Mocha Brown Very Light,#000000,0,0,0
+304,Red Medium,#000000,0,0,0
+3041,Antique Violet Medium,#000000,0,0,0
+3042,Antique Violet Light,#000000,0,0,0
+3045,Yellow Beige Dark,#000000,0,0,0
+3046,Yellow Beige Medium,#000000,0,0,0
+3047,Yellow Beige Light,#000000,0,0,0
+3051,Green Gray Dark,#000000,0,0,0
+3052,Green Gray Medium,#000000,0,0,0
+3053,Green Gray,#000000,0,0,0
+3064,Desert Sand,#000000,0,0,0
+307,Lemon,#000000,0,0,0
+3072,Beaver Gray Very Light,#000000,0,0,0
+3078,Golden Yellow Very Light,#000000,0,0,0
+309,Rose Dark,#000000,0,0,0
+31,Blueberry,#000000,0,0,0
+310,Black,#000000,0,0,0
+311,Wedgewood Ultra Very Dark,#000000,0,0,0
+312,Baby Blue Very Dark,#000000,0,0,0
+315,Antique Mauve Medium Dark,#000000,0,0,0
+316,Antique Mauve Medium,#000000,0,0,0
+317,Pewter Gray,#000000,0,0,0
+318,Steel Gray Light,#000000,0,0,0
+319,Pistachio Grn Very Dark,#000000,0,0,0
+32,Blueberry Dark,#000000,0,0,0
+320,Pistachio Green Medium,#000000,0,0,0
+321,Red,#000000,0,0,0
+322,Baby Blue Dark,#000000,0,0,0
+326,Rose Very Dark,#000000,0,0,0
+327,Violet Dark,#000000,0,0,0
+33,Fuschia,#000000,0,0,0
+3325,Baby Blue Light,#000000,0,0,0
+3326,Rose Light,#000000,0,0,0
+3328,Salmon Dark,#000000,0,0,0
+333,Blue Violet Very Dark,#000000,0,0,0
+334,Baby Blue Medium,#000000,0,0,0
+3340,Apricot Medium,#000000,0,0,0
+3341,Apricot,#000000,0,0,0
+3345,Hunter Green Dark,#000000,0,0,0
+3346,Hunter Green,#000000,0,0,0
+3347,Yellow Green Medium,#000000,0,0,0
+3348,Yellow Green Light,#000000,0,0,0
+335,Rose,#000000,0,0,0
+3350,Dusty Rose Ultra Dark,#000000,0,0,0
+3354,Dusty Rose Light,#000000,0,0,0
+336,Navy Blue,#000000,0,0,0
+3362,Pine Green Dark,#000000,0,0,0
+3363,Pine Green Medium,#000000,0,0,0
+3364,Pine Green,#000000,0,0,0
+3371,Black Brown,#000000,0,0,0
+34,Fuschia Dark,#000000,0,0,0
+340,Blue Violet Medium,#000000,0,0,0
+341,Blue Violet Light,#000000,0,0,0
+347,Salmon Very Dark,#000000,0,0,0
+349,Coral Dark,#000000,0,0,0
+35,Fuschia Very Dark,#000000,0,0,0
+350,Coral Medium,#000000,0,0,0
+351,Coral,#000000,0,0,0
+352,Coral Light,#000000,0,0,0
+353,Peach,#000000,0,0,0
+355,Terra Cotta Dark,#000000,0,0,0
+356,Terra Cotta Medium,#000000,0,0,0
+3607,Plum Light,#000000,0,0,0
+3608,Plum Very Light,#000000,0,0,0
+3609,Plum Ultra Light,#000000,0,0,0
+367,Pistachio Green Dark,#000000,0,0,0
+368,Pistachio Green Light,#000000,0,0,0
+3685,Mauve Very Dark,#000000,0,0,0
+3687,Mauve,#000000,0,0,0
+3688,Mauve Medium,#000000,0,0,0
+3689,Mauve Light,#000000,0,0,0
+369,Pistachio Green Very Light,#000000,0,0,0
+370,Mustard Medium,#000000,0,0,0
+3705,Melon Dark,#000000,0,0,0
+3706,Melon Medium,#000000,0,0,0
+3708,Melon Light,#000000,0,0,0
+371,Mustard,#000000,0,0,0
+3712,Salmon Medium,#000000,0,0,0
+3713,Salmon Very Light,#000000,0,0,0
+3716,Dusty Rose Medium Very Light,#000000,0,0,0
+372,Mustard Light,#000000,0,0,0
+3721,Shell Pink Dark,#000000,0,0,0
+3722,Shell Pink Medium,#000000,0,0,0
+3726,Antique Mauve Dark,#000000,0,0,0
+3727,Antique Mauve Light,#000000,0,0,0
+3731,Dusty Rose Very Dark,#000000,0,0,0
+3733,Dusty Rose,#000000,0,0,0
+3740,Antique Violet Dark,#000000,0,0,0
+3743,Antique Violet Very Light,#000000,0,0,0
+3746,Blue Violet Dark,#000000,0,0,0
+3747,Blue Violet Very Light,#000000,0,0,0
+3750,Antique Blue Very Dark,#000000,0,0,0
+3752,Antique Blue Very Light,#000000,0,0,0
+3753,Antique Blue Ultra Very Light,#000000,0,0,0
+3755,Baby Blue,#000000,0,0,0
+3756,Baby Blue Ultra Very Light,#000000,0,0,0
+3760,Wedgewood Medium,#000000,0,0,0
+3761,Sky Blue Light,#000000,0,0,0
+3765,Peacock Blue Very Dark,#000000,0,0,0
+3766,Peacock Blue Light,#000000,0,0,0
+3768,Gray Green Dark,#000000,0,0,0
+3770,Tawny Vy Light,#000000,0,0,0
+3771,Terra Cotta Ultra Very Light,#000000,0,0,0
+3772,Desert Sand Very Dark,#000000,0,0,0
+3773,Desert Sand Dark,#000000,0,0,0
+3774,Desert Sand Very Light,#000000,0,0,0
+3776,Mahogany Light,#000000,0,0,0
+3777,Terra Cotta Very Dark,#000000,0,0,0
+3778,Terra Cotta Light,#000000,0,0,0
+3779,Rosewood Ultra Very Light,#000000,0,0,0
+3781,Mocha Brown Dark,#000000,0,0,0
+3782,Mocha Brown Light,#000000,0,0,0
+3787,Brown Gray Dark,#000000,0,0,0
+3790,Beige Gray Ultra Dark,#000000,0,0,0
+3799,Pewter Gray Very Dark,#000000,0,0,0
+3801,Melon Very Dark,#000000,0,0,0
+3802,Antique Mauve Very Darkv,#000000,0,0,0
+3803,Mauve Dark,#000000,0,0,0
+3804,Cyclamen Pink Dark,#000000,0,0,0
+3805,Cyclamen Pink,#000000,0,0,0
+3806,Cyclamen Pink Light,#000000,0,0,0
+3807,Cornflower Blue,#000000,0,0,0
+3808,Turquoise Ultra Very Dark,#000000,0,0,0
+3809,Turquoise Vy Dark,#000000,0,0,0
+3810,Turquoise Dark,#000000,0,0,0
+3811,Turquoise Very Light,#000000,0,0,0
+3812,Sea Green Very Dark,#000000,0,0,0
+3813,Blue Green Light,#000000,0,0,0
+3814,Aquamarine,#000000,0,0,0
+3815,Celadon Green Dark,#000000,0,0,0
+3816,Celadon Green,#000000,0,0,0
+3817,Celadon Green Light,#000000,0,0,0
+3818,Emerald Green Ultra Very Dark,#000000,0,0,0
+3819,Moss Green Light,#000000,0,0,0
+3820,Straw Dark,#000000,0,0,0
+3821,Straw,#000000,0,0,0
+3822,Straw Light,#000000,0,0,0
+3823,Yellow Ultra Pale,#000000,0,0,0
+3824,Apricot Light,#000000,0,0,0
+3825,Pumpkin Pale,#000000,0,0,0
+3826,Golden Brown,#000000,0,0,0
+3827,Golden Brown Pale,#000000,0,0,0
+3828,Hazelnut Brown,#000000,0,0,0
+3829,Old Gold Vy Dark,#000000,0,0,0
+3830,Terra Cotta,#000000,0,0,0
+3831,Raspberry Dark,#000000,0,0,0
+3832,Raspberry Medium,#000000,0,0,0
+3833,Raspberry Light,#000000,0,0,0
+3834,Grape Dark,#000000,0,0,0
+3835,Grape Medium,#000000,0,0,0
+3836,Grape Light,#000000,0,0,0
+3837,Lavender Ultra Dark,#000000,0,0,0
+3838,Lavender Blue Dark,#000000,0,0,0
+3839,Lavender Blue Medium,#000000,0,0,0
+3840,Lavender Blue Light,#000000,0,0,0
+3841,Baby Blue Pale,#000000,0,0,0
+3842,Wedgewood Very Dark,#000000,0,0,0
+3843,Electric Blue,#000000,0,0,0
+3844,Turquoise Bright Dark,#000000,0,0,0
+3845,Turquoise Bright Medium,#000000,0,0,0
+3846,Turquoise Bright Light,#000000,0,0,0
+3847,Teal Green Dark,#000000,0,0,0
+3848,Teal Green Medium,#000000,0,0,0
+3849,Teal Green Light,#000000,0,0,0
+3850,Green Bright Dark,#000000,0,0,0
+3851,Green Bright Light,#000000,0,0,0
+3852,Straw Very Dark,#000000,0,0,0
+3853,Autumn Gold Dark,#000000,0,0,0
+3854,Autumn Gold Medium,#000000,0,0,0
+3855,Autumn Gold Light,#000000,0,0,0
+3856,Mahogany Ultra Very Light,#000000,0,0,0
+3857,Rosewood Dark,#000000,0,0,0
+3858,Rosewood Medium,#000000,0,0,0
+3859,Rosewood Light,#000000,0,0,0
+3860,Cocoa,#000000,0,0,0
+3861,Cocoa Light,#000000,0,0,0
+3862,Mocha Beige Dark,#000000,0,0,0
+3863,Mocha Beige Medium,#000000,0,0,0
+3864,Mocha Beige Light,#000000,0,0,0
+3865,Winter White,#000000,0,0,0
+3866,Mocha Brown Ultra Very Light,#000000,0,0,0
+400,Mahogany Dark,#000000,0,0,0
+402,Mahogany Very Light,#000000,0,0,0
+407,Desert Sand Medium,#000000,0,0,0
+413,Pewter Gray Dark,#000000,0,0,0
+414,Steel Gray Dark,#000000,0,0,0
+415,Pearl Gray,#000000,0,0,0
+420,Hazelnut Brown Dark,#000000,0,0,0
+422,Hazelnut Brown Light,#000000,0,0,0
+433,Brown Medium,#000000,0,0,0
+434,Brown Light,#000000,0,0,0
+435,Brown Very Light,#000000,0,0,0
+436,Tan,#000000,0,0,0
+437,Tan Light,#000000,0,0,0
+444,Lemon Dark,#000000,0,0,0
+445,Lemon Light,#000000,0,0,0
+451,Shell Gray Dark,#000000,0,0,0
+452,Shell Gray Medium,#000000,0,0,0
+453,Shell Gray Light,#000000,0,0,0
+469,Avocado Green,#000000,0,0,0
+470,Avocado Grn Light,#000000,0,0,0
+471,Avocado Grn Very Light,#000000,0,0,0
+472,Avocado Green Ultra Light,#000000,0,0,0
+498,Red Dark,#000000,0,0,0
+500,Blue Green Very Dark,#000000,0,0,0
+501,Blue Green Dark,#000000,0,0,0
+502,Blue Green,#000000,0,0,0
+503,Blue Green Medium,#000000,0,0,0
+504,Blue Green Very Light,#000000,0,0,0
+505,Jade Green,#000000,0,0,0
+517,Wedgewood Dark,#000000,0,0,0
+518,Wedgewood Light,#000000,0,0,0
+519,Sky Blue,#000000,0,0,0
+520,Fern Green Dark,#000000,0,0,0
+522,Fern Green,#000000,0,0,0
+523,Fern Green Light,#000000,0,0,0
+524,Fern Green Very Light,#000000,0,0,0
+535,Ash Gray Very Light,#000000,0,0,0
+543,Beige Brown Ultra Very Light,#000000,0,0,0
+550,Violet Very Dark,#000000,0,0,0
+552,Violet  Medium,#000000,0,0,0
+553,Violet,#000000,0,0,0
+554,Violet Light,#000000,0,0,0
+561,Celadon Green VD,#000000,0,0,0
+562,Jade Medium,#000000,0,0,0
+563,Jade Light,#000000,0,0,0
+564,Jade Very Light,#000000,0,0,0
+580,Moss Green Dark,#000000,0,0,0
+581,Moss Green,#000000,0,0,0
+597,Turquoise,#000000,0,0,0
+598,Turquoise Light,#000000,0,0,0
+600,Cranberry Very Dark,#000000,0,0,0
+601,Cranberry Dark,#000000,0,0,0
+602,Cranberry Medium,#000000,0,0,0
+603,Cranberry,#000000,0,0,0
+604,Cranberry Light,#000000,0,0,0
+605,Cranberry Very Light,#000000,0,0,0
+606,Orange Red Bright,#000000,0,0,0
+608,Burnt Orange Bright,#000000,0,0,0
+610,Drab Brown Dark,#000000,0,0,0
+611,Drab Brown,#000000,0,0,0
+612,Drab Brown Light,#000000,0,0,0
+613,Drab Brown Very Light,#000000,0,0,0
+632,Desert Sand Ultra Very Dark,#000000,0,0,0
+640,Beige Gray Very Dark,#000000,0,0,0
+642,Beige Gray Dark,#000000,0,0,0
+644,Beige Gray Medium,#000000,0,0,0
+645,Beaver Gray Very Dark,#000000,0,0,0
+646,Beaver Gray Dark,#000000,0,0,0
+647,Beaver Gray Medium,#000000,0,0,0
+648,Beaver Gray Light,#000000,0,0,0
+666,Bright Red,#000000,0,0,0
+676,Old Gold Light,#000000,0,0,0
+677,Old Gold Very Light,#000000,0,0,0
+680,Old Gold Dark,#000000,0,0,0
+699,Green,#000000,0,0,0
+700,Green Bright,#000000,0,0,0
+701,Green Light,#000000,0,0,0
+702,Kelly Green,#000000,0,0,0
+703,Chartreuse,#000000,0,0,0
+704,Chartreuse Bright,#000000,0,0,0
+712,Cream,#000000,0,0,0
+718,Plum,#000000,0,0,0
+720,Orange Spice Dark,#000000,0,0,0
+721,Orange Spice Medium,#000000,0,0,0
+722,Orange Spice Light,#000000,0,0,0
+725,Topaz Medium Light,#000000,0,0,0
+726,Topaz Light,#000000,0,0,0
+727,Topaz Very Light,#000000,0,0,0
+728,Topaz,#000000,0,0,0
+729,Old Gold Medium,#000000,0,0,0
+730,Olive Green Very Dark,#000000,0,0,0
+731,Olive Green Dark,#000000,0,0,0
+732,Olive Green,#000000,0,0,0
+733,Olive Green Medium,#000000,0,0,0
+734,Olive Green Light,#000000,0,0,0
+738,Tan Very Light,#000000,0,0,0
+739,Tan Ultra Very Light,#000000,0,0,0
+740,Tangerine,#000000,0,0,0
+741,Tangerine Medium,#000000,0,0,0
+742,Tangerine Light,#000000,0,0,0
+743,Yellow Medium,#000000,0,0,0
+744,Yellow Pale,#000000,0,0,0
+745,Yellow Pale Light,#000000,0,0,0
+746,Off White,#000000,0,0,0
+747,Peacock Blue Very Light,#000000,0,0,0
+754,Peach Light,#000000,0,0,0
+758,Terra Cotta Very Light,#000000,0,0,0
+760,Salmon,#000000,0,0,0
+761,Salmon Light,#000000,0,0,0
+762,Pearl Gray Very Light,#000000,0,0,0
+772,Yellow Green Very Light,#000000,0,0,0
+775,Baby Blue Very Light,#000000,0,0,0
+776,Pink Medium,#000000,0,0,0
+777,Raspberry Very Dark,#000000,0,0,0
+778,Antique Mauve Very Light,#000000,0,0,0
+779,Cocoa Dark,#000000,0,0,0
+780,Topaz Ultra Very Dark,#000000,0,0,0
+781,Topaz Very Dark,#000000,0,0,0
+782,Topaz Dark,#000000,0,0,0
+783,Topaz Medium,#000000,0,0,0
+791,Cornflower Blue Very Dark,#000000,0,0,0
+792,Cornflower Blue Dark,#000000,0,0,0
+793,Cornflower Blue Medium,#000000,0,0,0
+794,Cornflower Blue Light,#000000,0,0,0
+796,Royal Blue Dark,#000000,0,0,0
+797,Royal Blue,#000000,0,0,0
+798,Delft Blue Dark,#000000,0,0,0
+799,Delft Blue Medium,#000000,0,0,0
+800,Delft Blue Pale,#000000,0,0,0
+801,Coffee Brown Dark,#000000,0,0,0
+803,Baby Blue Ultra Very Dark,#000000,0,0,0
+806,Peacock Blue Dark,#000000,0,0,0
+807,Peacock Blue,#000000,0,0,0
+809,Delft Blue,#000000,0,0,0
+813,Blue Light,#000000,0,0,0
+814,Garnet Dark,#000000,0,0,0
+815,Garnet Medium,#000000,0,0,0
+816,Garnet,#000000,0,0,0
+817,Coral Red Very Dark,#000000,0,0,0
+818,Baby Pink,#000000,0,0,0
+819,Baby Pink Light,#000000,0,0,0
+820,Royal Blue Very Dark,#000000,0,0,0
+822,Beige Gray Light,#000000,0,0,0
+823,Navy Blue Dark,#000000,0,0,0
+824,Blue Very Dark,#000000,0,0,0
+825,Blue Dark,#000000,0,0,0
+826,Blue Medium,#000000,0,0,0
+827,Blue Very Light,#000000,0,0,0
+828,Sky Blue Very Light,#000000,0,0,0
+829,Golden Olive Very Dark,#000000,0,0,0
+830,Golden Olive Dark,#000000,0,0,0
+831,Golden Olive Medium,#000000,0,0,0
+832,Golden Olive,#000000,0,0,0
+833,Golden Olive Light,#000000,0,0,0
+834,Golden Olive Very Light,#000000,0,0,0
+838,Beige Brown Very Dark,#000000,0,0,0
+839,Beige Brown Dark,#000000,0,0,0
+840,Beige Brown Medium,#000000,0,0,0
+841,Beige Brown Light,#000000,0,0,0
+842,Beige Brown Very Light,#000000,0,0,0
+844,Beaver Gray Ultra Dark,#000000,0,0,0
+869,Hazelnut Brown Very Dark,#000000,0,0,0
+890,Pistachio Grn Ultra Very Dark,#000000,0,0,0
+891,Carnation Dark,#000000,0,0,0
+892,Carnation Medium,#000000,0,0,0
+893,Carnation Light,#000000,0,0,0
+894,Carnation Very Light,#000000,0,0,0
+895,Hunter Green Very Dark,#000000,0,0,0
+898,Coffee Brown Very Dark,#000000,0,0,0
+899,Rose Medium,#000000,0,0,0
+900,Burnt Orange Dark,#000000,0,0,0
+902,Garnet Very Dark,#000000,0,0,0
+904,Parrot Green Very Dark,#000000,0,0,0
+905,Parrot Green Dark,#000000,0,0,0
+906,Parrot Green Medium,#000000,0,0,0
+907,Parrot Green Light,#000000,0,0,0
+909,Emerald Green Very Dark,#000000,0,0,0
+910,Emerald Green Dark,#000000,0,0,0
+911,Emerald Green Medium,#000000,0,0,0
+912,Emerald Green Light,#000000,0,0,0
+913,Nile Green Medium,#000000,0,0,0
+915,Plum Dark,#000000,0,0,0
+917,Plum Medium,#000000,0,0,0
+918,Red Copper Dark,#000000,0,0,0
+919,Red Copper,#000000,0,0,0
+920,Copper Medium,#000000,0,0,0
+921,Copper,#000000,0,0,0
+922,Copper Light,#000000,0,0,0
+924,Gray Green Vy Dark,#000000,0,0,0
+926,Gray Green Medium,#000000,0,0,0
+927,Gray Green Light,#000000,0,0,0
+928,Gray Green Very Light,#000000,0,0,0
+930,Antique Blue Dark,#000000,0,0,0
+931,Antique Blue Medium,#000000,0,0,0
+932,Antique Blue Light,#000000,0,0,0
+934,Avocado Grn Black,#000000,0,0,0
+935,Avocado Green Dark,#000000,0,0,0
+936,Avocado Green Very Dark,#000000,0,0,0
+937,Avocado Green Medium,#000000,0,0,0
+938,Coffee Brown Ultra Dark,#000000,0,0,0
+939,Navy Blue Very Dark,#000000,0,0,0
+943,Green Bright Medium,#000000,0,0,0
+945,Tawny,#000000,0,0,0
+946,Burnt Orange Medium,#000000,0,0,0
+947,Burnt Orange,#000000,0,0,0
+948,Peach Very Light,#000000,0,0,0
+950,Desert Sand Light,#000000,0,0,0
+951,Tawny Light,#000000,0,0,0
+954,Nile Green,#000000,0,0,0
+955,Nile Green Light,#000000,0,0,0
+956,Geranium,#000000,0,0,0
+957,Geranium Pale,#000000,0,0,0
+958,Sea Green Dark,#000000,0,0,0
+959,Sea Green Medium,#000000,0,0,0
+961,Dusty Rose Dark,#000000,0,0,0
+962,Dusty Rose Medium,#000000,0,0,0
+963,Dusty Rose Ultra Very Light,#000000,0,0,0
+964,Sea Green Light,#000000,0,0,0
+966,Jade Ultra Very Light,#000000,0,0,0
+967,Apricot Very Light,#000000,0,0,0
+970,Pumpkin Light,#000000,0,0,0
+971,Pumpkin,#000000,0,0,0
+972,Canary Deep,#000000,0,0,0
+973,Canary Bright,#000000,0,0,0
+975,Golden Brown Dark,#000000,0,0,0
+976,Golden Brown Medium,#000000,0,0,0
+977,Golden Brown Light,#000000,0,0,0
+986,Forest Green Very Dark,#000000,0,0,0
+987,Forest Green Dark,#000000,0,0,0
+988,Forest Green Medium,#000000,0,0,0
+989,Forest Green,#000000,0,0,0
+991,Aquamarine Dark,#000000,0,0,0
+992,Aquamarine Light,#000000,0,0,0
+993,Aquamarine Very Light,#000000,0,0,0
+995,Electric Blue Dark,#000000,0,0,0
+996,Electric Blue Medium,#000000,0,0,0
+B5200,Snow White,#000000,0,0,0
+BLANC,White,#000000,0,0,0
+ECRU,Ecru,#000000,0,0,0

@@ -1,0 +1,338 @@
+[
+  {
+    "code": "P01",
+    "name": "White",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P02",
+    "name": "Cream",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P03",
+    "name": "Yellow",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P04",
+    "name": "Orange",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P05",
+    "name": "Red",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P06",
+    "name": "Bubblegum",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P07",
+    "name": "Purple",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P08",
+    "name": "Dark Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P09",
+    "name": "Light Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P10",
+    "name": "Dark Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P11",
+    "name": "Light Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P12",
+    "name": "Brown",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P17",
+    "name": "Cheddar",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P18",
+    "name": "Black",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P19",
+    "name": "Clear",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P20",
+    "name": "Rust",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P21",
+    "name": "Light Brown",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P33",
+    "name": "Peach",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P35",
+    "name": "Tan",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P38",
+    "name": "Magenta",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P52",
+    "name": "Pastel Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P53",
+    "name": "Pastel Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P54",
+    "name": "Pastel Lavender",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P56",
+    "name": "Pastel Yellow",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P58",
+    "name": "Toothpaste",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P59",
+    "name": "Hot Coral",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P60",
+    "name": "Plum",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P61",
+    "name": "Kiwi Lime",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P62",
+    "name": "Turquoise",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P63",
+    "name": "Blush",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P65",
+    "name": "Pearl White",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P70",
+    "name": "Periwinkle",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P72",
+    "name": "Clear Blue",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P75",
+    "name": "Glow-in-the-Dark Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P79",
+    "name": "Light Pink",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P80",
+    "name": "Parrot Green",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P83",
+    "name": "Pink",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P85",
+    "name": "Gold Metallic",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P88",
+    "name": "Raspberry",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P90",
+    "name": "Butterscotch",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P92",
+    "name": "Dark Grey",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  },
+  {
+    "code": "P93",
+    "name": "Light Grey",
+    "hex": "#000000",
+    "r": 0,
+    "g": 0,
+    "b": 0
+  }
+]

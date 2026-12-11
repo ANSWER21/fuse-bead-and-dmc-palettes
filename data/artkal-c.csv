@@ -1,0 +1,32 @@
+code,name,hex,r,g,b
+C01,White,#000000,0,0,0
+C02,Black,#000000,0,0,0
+C03,Red,#000000,0,0,0
+C04,Yellow,#000000,0,0,0
+C05,Royal Blue,#000000,0,0,0
+C06,Forest Green,#000000,0,0,0
+C07,Orange,#000000,0,0,0
+C08,Pink,#000000,0,0,0
+C09,Purple,#000000,0,0,0
+C10,Brown,#000000,0,0,0
+C12,Cheddar,#000000,0,0,0
+C14,Magenta,#000000,0,0,0
+C17,Cream,#000000,0,0,0
+C19,Clear,#000000,0,0,0
+C21,Sage Screen,#000000,0,0,0
+C24,Sky Blue,#000000,0,0,0
+C27,Mint Green,#000000,0,0,0
+C31,Coral,#000000,0,0,0
+C34,Lavender,#000000,0,0,0
+C42,Butterscotch,#000000,0,0,0
+C44,Rust,#000000,0,0,0
+C46,Tan,#000000,0,0,0
+C52,Light Pink,#000000,0,0,0
+C55,Kiwi Lime,#000000,0,0,0
+C58,Peach,#000000,0,0,0
+C65,Pearl White,#000000,0,0,0
+C67,Dark Gray,#000000,0,0,0
+C68,Light Gray,#000000,0,0,0
+C72,Translucent Blue,#000000,0,0,0
+C75,Glow Green,#000000,0,0,0
+C85,Gold Metallic,#000000,0,0,0

@@ -1,0 +1,19 @@
+code,name,hex,r,g,b
+IK01,White,#000000,0,0,0
+IK02,Black,#000000,0,0,0
+IK03,Grey,#000000,0,0,0
+IK04,Brown,#000000,0,0,0
+IK05,Beige,#000000,0,0,0
+IK06,Red,#000000,0,0,0
+IK07,Orange,#000000,0,0,0
+IK08,Yellow,#000000,0,0,0
+IK09,Pastel Yellow,#000000,0,0,0
+IK10,Light Green,#000000,0,0,0
+IK11,Dark Green,#000000,0,0,0
+IK12,Turquoise,#000000,0,0,0
+IK13,Light Blue,#000000,0,0,0
+IK14,Dark Blue,#000000,0,0,0
+IK15,Purple,#000000,0,0,0
+IK16,Light Pink,#000000,0,0,0
+IK17,Hot Pink,#000000,0,0,0
+IK18,Clear,#000000,0,0,0
